@@ -1,0 +1,59 @@
+/* Basic CSS for the navigation bar */
+*{
+margin:0;
+padding:0;
+box-sizing: border-box;
+}
+nav {
+    background-color: green;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+nav ul {
+    list-style-type:none;
+    /*padding:0;*/
+}
+nav ul li{
+    display: inline;
+    margin-right:10px;
+}
+nav a{
+text-decoration: none;
+color: white ;
+font-weight:bold;
+}
+body {
+    margin:0;
+    height: 100vh;
+    background-image: url('newtravel.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+h2{
+    position:absolute;
+    top: 31%;
+    left: 2%;
+    text-align: left;
+    padding: 2px;
+    margin: 1px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 200%;
+    font-weight: bold;
+    color:rgb(139, 139, 139);
+
+}
+h3{
+    position:absolute;
+    top: 40%;
+    left: 2%;
+    text-align: left;
+    padding: 2px;
+    margin: 1px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 50%;
+    font-weight: normal;
+    color:white;
+}
